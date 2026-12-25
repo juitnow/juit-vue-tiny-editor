@@ -1,6 +1,6 @@
 {
   "name": "@juit/vue-tiny-editor",
-  "version": "1.0.101",
+  "version": "1.0.102",
   "type": "module",
   "exports": {
     ".": {
@@ -17,24 +17,24 @@
     "test": "vitest"
   },
   "peerDependencies": {
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "^7.61.1",
-    "@plugjs/eslint-plugin": "^0.7.24",
+    "@microsoft/api-extractor": "^7.61.2",
+    "@plugjs/eslint-plugin": "^0.7.25",
     "@types/node": "<25",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "jsdom": "^31.3.0",
     "typescript": "<7",
     "unplugin-dts": "^1.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-svg-loader": "^5.1.3",
     "vitest": "^5.1.2",
-    "vue": "^3.5.47",
-    "vue-tsc": "^3.4.3"
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.4"
   },
   "author": "Juit Developers <developers@juit.com>",
   "license": "Apache-2.0",
